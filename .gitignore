@@ -1,0 +1,37 @@
+# Archivos de compilación MPLAB X
+DATALOGGER.X/build/
+DATALOGGER.X/dist/
+DATALOGGER.X/nbproject/private/
+
+# Archivos intermedios de compilación
+*.p1
+*.p1.d
+*.i
+*.lst
+*.obj
+*.o
+*.d
+*.elf
+*.hex
+*.hxl
+*.map
+*.sym
+*.cmf
+*.cof
+*.mum
+*.rlf
+*.sdb
+
+# Archivos de simulación Proteus
+*.workspace
+*.DSN~
+*.PWI
+
+# Archivos temporales
+*.tmp
+*.bak
+*~
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
